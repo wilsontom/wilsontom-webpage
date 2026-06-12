@@ -1,0 +1,23 @@
+---
+title: "Tom Wilson"
+image: "images/profile_photo.png"
+about:
+  template: trestles
+  links:
+    - text: '<i class="ai ai-cv fa-lg"></i>'
+      href: cv.qmd
+    - icon: github
+      href: https://github.com/wilsontom
+    - icon: linkedin
+      href: https://www.linkedin.com/in/thomas-wilson-58ab98331
+    - text: '<i class="ai ai-google-scholar fa-lg"></i>'
+      href: https://scholar.google.com/citations?user=DzSD8mQAAAAJ
+    - text: '<i class="ai ai-orcid fa-lg"></i>'
+      href: https://orcid.org/0000-0003-3112-4682
+---
+
+### Hello !
+
+I am a research fellow based in the Department of Life Sciences at [Aberystwyth University](http://https://www.aber.ac.uk/en/), UK. My works focuses around the use of mass-spectrometry based metabolomics to better measure dietary intake and improve our understanding of the causes and impact of diet-related disease.
+
+My work is interdisciplinary in nature and I actively work across discplines outside of biological sciences - mainly computer science and social science. 
